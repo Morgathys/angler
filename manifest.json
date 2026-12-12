@@ -1,0 +1,13 @@
+{
+  "manifest_version": 1,
+  "slug": "angler",
+  "name": "Angler's Logbook",
+  "version": "1.5.0",
+  "description": "Logs every fish you catch by location, bait and day or night, with catch rates in percent.",
+  "author": "Morgathys",
+  "files": [
+    "angler.lua"
+  ],
+  "min_api_version": 32,
+  "support_url": "https://github.com/Morgathys/SotA_LUA"
+}
